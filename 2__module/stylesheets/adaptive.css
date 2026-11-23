@@ -1,0 +1,13 @@
+@media screen and (max-width: 600px) {
+    .logo {
+        display: none;
+    }
+    header {
+        justify-content: center;
+        bottom: 0;
+        top: auto;
+    }
+    .menu {
+        justify-content: space-around;
+    }
+}
